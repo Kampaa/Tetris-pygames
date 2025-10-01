@@ -14,7 +14,7 @@ clock = pygame.time.Clock()
 game = Game()
 
 GAME_UPDATE = pygame.USEREVENT
-pygame.time.set_timer(GAME_UPDATE, 50)
+pygame.time.set_timer(GAME_UPDATE, 200)
 
 # game loop
 while True:
